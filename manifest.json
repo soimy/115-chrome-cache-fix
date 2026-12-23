@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "115 播放无缓存修复",
+  "version": "1.0.0",
+  "description": "仅对 115 在线播放页持久启用与 DevTools Disable cache 等效的会话设置，避开原生媒体的 304 重试循环。",
+  "permissions": ["debugger", "alarms"],
+  "host_permissions": ["https://115.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "115 播放无缓存修复",
+    "default_popup": "popup.html"
+  }
+}

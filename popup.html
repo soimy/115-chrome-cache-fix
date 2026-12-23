@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { width: 320px; margin: 14px; font: 13px/1.55 system-ui, sans-serif; color: #202124; }
+      h1 { margin: 0 0 8px; font-size: 15px; }
+      #status { font-weight: 600; }
+      pre { margin: 8px 0; padding: 8px; border-radius: 6px; background: #f1f3f4; white-space: pre-wrap; }
+      p { margin: 8px 0 0; color: #5f6368; }
+    </style>
+  </head>
+  <body>
+    <h1>115 播放无缓存修复</h1>
+    <div id="status">正在检查…</div>
+    <pre id="stats"></pre>
+    <p>只接管 115 在线播放页。保持此扩展启用；关闭 DevTools 不会影响它。</p>
+    <script src="popup.js"></script>
+  </body>
+</html>
